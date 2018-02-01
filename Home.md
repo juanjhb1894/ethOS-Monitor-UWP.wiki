@@ -1,1 +1,1 @@
-Welcome to the ethOS-Monitor-UWP wiki!
+Welcome to the ethOS Monitor for UWP wiki!
