@@ -1,3 +1,3 @@
-# Welcome to the ethOS Monitor for UWP wiki!
+## Welcome to the ethOS Monitor for UWP wiki!
 
 Here you will find all the information you need to get started with this project.
