@@ -4,3 +4,5 @@ But you can also try to in any of this other ways:
 
 * e-mail: juanjesus1894@hotmail.com
 * Telegram Channel: t.me/ethosmonitoruwp
+
+**Note: Staff can give you support in English and Spanish.**
