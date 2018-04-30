@@ -1,4 +1,5 @@
-# My menu
+# Documentation
+
 * [Home][home]
 * [Features][features]
 * [Support][support]
