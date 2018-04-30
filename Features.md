@@ -12,4 +12,4 @@
 * Update miners with a button
 * Stop mining, reboot rig, start mining and shut down
 * Show Real-time miner
-* Remote configuration (Building...)
+* Remote configuration
